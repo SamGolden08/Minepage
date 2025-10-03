@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Raleway", sans-serif;
+  box-sizing: border-box;
+}
+
+:root{
+  --verde: #91c151e9;
+}
+
+/*Body */
+
+body{
+  height: 100vh;
+  background-image: url("../public/FondoMinecraft.jpg") ;
+  background-size: cover;
+  background-attachment: fixed;
+  position: static;
+}
+
+/*Header */
+
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 6pc;
+
+  background-color: var(--verde);
+}
+
+header img{
+  width: 25pc;
+}
+
+header ul{
+  display: flex;
+  justify-content: space-between;
+
+  font-size: 25px;
+
+  width: 25pc;
+  margin-right: 10px;
+}
+
+.ImgLogIn{
+  display: flex;
+  width: 7pc;
+}
+
+
+.ImgLogIn img{
+  width: 30px;
+  height: 30px;
+  margin-left: 5px
+}
+
+/*Seccion de la carta*/
+
+.SectCartas{
+  padding: 20px 30px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
+/*Carta de los mobs*/
+
+.Carta{
+  background-color: var(--verde);
+  border-radius: 15px;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  width: 15pc;
+  height: 18pc;
+}
+
+.Carta img{
+  border: 2px solid blue;
+  margin-top: 10px;
+  border-radius: 11px;
+  width: 13pc;
+  height: 10pc;
+}
+
+.CartaText{
+  margin-top: 10px;
+  width: 14pc;
+  font-size: 25px
+}
+
+/*Responsive*/
+
+@media screen and (max-width: 806px) {
+  
+  header{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 12pc;
+  }
+  
+  header ul{
+    width: 80%;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+
+  header li{
+    padding: 0 5px;
+  }
+
+  header img{
+    width: 50%;
+  }
+
+  .ImgLogIn{
+    width: 8pc;
+  }
+}
+
+@media screen and (max-width: 663px) {
+   header img{
+    width: 60%;
+  }
+}
